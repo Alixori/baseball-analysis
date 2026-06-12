@@ -1,0 +1,17 @@
+# Virtual environment — rebuilt from requirements.txt, never committed
+venv/
+
+# Data files — large and regenerable (see README: run fetch_data.py then build_db.py)
+data/*.csv
+data/*.db
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Jupyter checkpoint files
+.ipynb_checkpoints/
+
+# OS / editor cruft
+.DS_Store
+.vscode/
